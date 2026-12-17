@@ -306,7 +306,7 @@ export default function Home() {
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 md:flex-row">
         
           <p className="text-center text-xs font-bold uppercase tracking-wider text-gray-500">
-            © {new Date().getFullYear()} Southern Shiners. All rights reserved.
+            © 2026 Southern Shiners. All rights reserved.
           </p>
 
           <a
